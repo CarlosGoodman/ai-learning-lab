@@ -1,0 +1,16 @@
+# Python virtual environments
+venv/
+.env
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
