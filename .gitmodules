@@ -1,0 +1,3 @@
+[submodule "projects/fitcoach-pro"]
+	path = projects/fitcoach-pro
+	url = https://github.com/CarlosGoodman/fitcoach-pro.git
